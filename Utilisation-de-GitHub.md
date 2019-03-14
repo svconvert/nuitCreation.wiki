@@ -1,14 +1,24 @@
 # Présentation rapide
-Github est un outils de versioning très complet.
-Il permet de partager les fichiers d'un projet tout en sauvegardant l'historique des contributions de chaque membre de l'équipe. Il n'y a ainsi plus à craindre que le travail de l'un ne soit écrasé par celui de l'autre.
+Github est un outil de gestion de projet très complet.
+Il permet de partager les fichiers d'un projet tout en sauvegardant l'historique des contributions de chaque membre de l'équipe (on appelle cela le "versioning"). Plus de risque de détruire ou d'effacer le travail d'un collègue, et l'on peut toujours revenir en arrière si une erreur a été commise, ou analyser toutes les contributions depuis l'apparition d'un bug, pour retrouver le coupable :-)
 Nous n'utiliserons pas toutes les fonctionnalités. Nous nous en servirons pour partager nos fichiers, conserver des informations utiles (ici, dans le wiki) et publier notre travail dans les [gh-pages](https://svconvert.github.io/nuitCreation/)
-Nous pourrons également utiliser l'[outil de gestion de projet](https://github.com/svconvert/nuitCreation/projects/1) qui est très facile à prendre en main et très ludique
+Nous pourrons également utiliser l'[outil de gestion de projet](https://github.com/svconvert/nuitCreation/projects/1) qui est très facile à prendre en main et très ludique. En outre, cet outil est très proche de ce qui est souvent utilisé en gestion de projet SI (Sciences de l'Information) dans le monde du travail (méthodes Agile).
 
 # Installation
 
 1. Créer un compte [GitHub](https://github.com/)
 2. Installer git : suivre cette [procédure](https://fr.atlassian.com/git/tutorials/install-git#windows), jusqu'à l'étape 4.
-3. Récupérer le repository : dans un terminal, naviguer jusqu'à un dossier prêt à recevoir notre répertoire de travail, puis lancer la commande : `git clone https://github.com/svconvert/nuitCreation.git`
+3. Récupérer le dépôt de notre projet : dans un terminal de commande, naviguer jusqu'à un dossier prêt à recevoir notre répertoire de travail avec les commandes, suivantes:
+- `dir`: liste le contenu d'un répertoire (répertoire = dossier = folder)
+- `chdir` : navigue dans un sous ou sur répertoire, puis lancer la commande : `git clone https://github.com/svconvert/nuitCreation.git`
+
+# Git, dépôt "local" et dépôt "serveur"
+
+Le projet est physiquement stocké sur un serveur (ici un espace de stockage mis à disposition par GitHub). Chaque contributeur a accès en réseau à ce serveur, dans notre cas par Internet.
+Chaque contributeur peut rapatrier chez lui depuis le serveur une version courante du projet (clone) ou la mettre à jour (pull). Il envoie une commande au serveur pour demander à ce que toutes les informations du dépôt et son contenu lui soient envoyés et soient copiés quelque part sur sa machine dans un répertoire (dossier) de son choix.
+Le contributeur travaille ensuite sur sa machine dans ce répertoire: il indique qu'il va apporter des modifications (souvent en créant sa propre branche, ce que nous verrons juste après) puis modifie des fichiers, en ajoute, en efface...etc A chaque instant, il peut "commiter", c'est à dire enregistrer un "état" de modification intermédiaire et lui associer un numéro unique. 
+Une fois son travail terminé, il va "merger". Il met à jour son dépôt, puis va fusionner dans sa branche toutes les nouvelles modifications qui ont pu etre faites dans l'intervalle par les autres. Il doit parfois résoudre des conflits à la main mais généralement, si on "merge" régulièrement, ce travail de fusion est rapide.
+Une fois que le contributeur s'est mis à jour et a rendu son travail compatible avec les nouveautés apportées par ses collègues, il renvoie le tout (il "push") sur le serveur central, soit sous sa branche, sois après avoir refusionné sa branche dans la branche principale si le développement est complètement terminé. Chaque "push" donne lieu a un nouveau numéro de commit. Tous les commits intermédiaires qu'aura pu faire le contributeur pour marquer les étapes de son travail seront visibles par les autres.
 
 # Les branches
 
