@@ -58,3 +58,6 @@ Dans l'onglet "Projects", j'ai créé un projet vierge pour notre site. C'est ic
 Pour chaque tâche à accomplir :
 1. Nous créons une "card" (cliquer sur le bouton "+" en regard de l'intitulé de la colonne "todo") Nous écrivons un texte court pour décrire la tâche qui doit être la plus granulaire possible (très petite), et nous l'affectons à une équipe.
 2. Lorsque toutes les tâches auxquelles on peut penser sont mises sous forme de tâches, nous pouvons nous mettre au travail : chaque équipe choisit le premier travail auquel il veut s'atteler et place la card associée (drag and drop) dans la colonne "in progress" (la barre de progression du projet se met à jour)
+
+# Les issues
+Pour aller plus loin, nous pourrons également utiliser les issues : dans l'onglet issue. Lorsqu'on rencontre une erreur sur le site, on ouvre une issue (un ticket en quelque sorte). On lui donne un titre, on décrit précisément le problème, et on indique qui doit intervenir. L'issue peut être ajoutée au projet : cliquer sur `+ Add cards` en haut à droite de la page du projet et sélectionner l'issue.
