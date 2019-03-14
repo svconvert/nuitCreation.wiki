@@ -1,0 +1,6 @@
+[Documentation du projet](https://docs.google.com/document/d/1N0bVhsTWRCr2LOQV7WUyNpX5KxmNMR4sFaschBWWlKY/edit?usp=sharing)   
+[Documentation github](https://github.com/svconvert/nuitCreation/wiki/Utilisation-de-gitHub)   
+[Installer git](https://fr.atlassian.com/git/tutorials/install-git#windows)   
+[Projet Géraldine et Séverine](https://github.com/svconvert/nuitCreation/projects/2)   
+[Projet Nuit de la création](https://github.com/svconvert/nuitCreation/projects/1)   
+[Documentation markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)   
