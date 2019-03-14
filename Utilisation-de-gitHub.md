@@ -29,7 +29,7 @@ Chaque personne peut avoir une branche dans laquelle elle travaille. Quand elle 
 5. Je récupère le master car il contient également le travail des autres
 6. Je recommence à travailler dans ma branche avec les derniers travaux de tous.
  
-## Les commandes
+# Les commandes
 
 * Cloner le répertoire de travail : `git clone https://github.com/svconvert/nuitCreation.git`
 * Créer une nouvelle branche `git branch -b "nom branche"`
@@ -43,4 +43,8 @@ Chaque personne peut avoir une branche dans laquelle elle travaille. Quand elle 
 4. Retourner dans sa branche : `git checkout "nomDeMaBranche"`
 5. Mélanger le travail du master à ma branche : `git rebase master`
 
-
+# Gestion du projet
+Dans l'onglet "Projects", j'ai créé un projet vierge pour notre site. C'est ici que l'on pourra créer notre "cahier des charges" de manière ludique et que l'on pourra vérifier l'état d'avancement de notre projet.
+Pour chaque tâche à accomplir :
+1. Nous créons une "card" (cliquer sur le bouton "+" en regard de l'intitulé de la colonne "todo") Nous écrivons un texte court pour décrire la tâche qui doit être la plus granulaire possible (très petite), et nous l'affectons à une équipe.
+2. Lorsque toutes les tâches auxquelles on peut penser sont mises sous forme de tâches, nous pouvons nous mettre au travail : chaque équipe choisit le premier travail auquel il veut s'atteler et place la card associée (drag and drop) dans la colonne "in progress" (la barre de progression du projet se met à jour)
