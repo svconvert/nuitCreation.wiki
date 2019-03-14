@@ -2,7 +2,7 @@
 Github est un outils de versioning très complet.
 Il permet de partager les fichiers d'un projet tout en sauvegardant l'historique des contributions de chaque membre de l'équipe. Il n'y a ainsi plus à craindre que le travail de l'un ne soit écrasé par celui de l'autre.
 Nous n'utiliserons pas toutes les fonctionnalités. Nous nous en servirons pour partager nos fichiers, conserver des informations utiles (ici, dans le wiki) et publier notre travail dans les [gh-pages](https://svconvert.github.io/nuitCreation/)
-Nous pourrons également utiliser l'[outil de gestion de projet](https://github.com/svconvert/nuitCreation/projects) qui est très facile à prendre en main et très ludique
+Nous pourrons également utiliser l'[outil de gestion de projet](https://github.com/svconvert/nuitCreation/projects/1) qui est très facile à prendre en main et très ludique
 
 # Installation
 
