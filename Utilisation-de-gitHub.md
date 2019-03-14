@@ -22,7 +22,7 @@ Chaque personne peut avoir une branche dans laquelle elle travaille. Quand elle 
 * Branche de test d'un code un peu ardu `testArdu` (en cas d'échec, on abandonne la branche et on en refabrique une à partir de la branche `master` qui est restée propre) 
 
 # Le principe
-1. Je récupère le répertoire de travail
+1. Je récupère le répertoire de travail (on dit "cloner")
 2. Je me crée une branche
 3. Dans ma branche, je fais de modifications au répertoire de travail.
 4. Je suis content de mon travail, je le mets dans le master pour le partager avec les autres et le sauvegarder.
@@ -31,6 +31,7 @@ Chaque personne peut avoir une branche dans laquelle elle travaille. Quand elle 
  
 ## Les commandes
 
+* Cloner le répertoire de travail : `git clone https://github.com/svconvert/nuitCreation.git`
 * Créer une nouvelle branche `git branch -b "nom branche"`
 * Enregistrer son travail dans sa branche : `git add --all`
 * Créer un commit (opération obligatoire avant de mélanger sa branche à une autre) : `git commit -m "Je dis ce que j'ai fait dans un petit message"`
