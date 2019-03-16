@@ -4,3 +4,4 @@
 [Projet Géraldine et Séverine](https://github.com/svconvert/nuitCreation/projects/2)   
 [Projet Nuit de la création](https://github.com/svconvert/nuitCreation/projects/1)   
 [Documentation markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)   
+[placeholder : créer des images de test](https://placeholder.com/)
