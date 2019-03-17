@@ -5,6 +5,7 @@
 [Projet Nuit de la création](https://github.com/svconvert/nuitCreation/projects/1)   
 [Documentation markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)   
 [Placeholder : créer des images de test](https://placeholder.com/)   
+[Iconfinder : créer des icônes (notamment le favicon](https://www.iconfinder.com)
 [Whimsical : outils pour faire des organigrammes](https://whimsical.co)   
 [Visual Studio Code : éditeur de code](https://code.visualstudio.com/)   
 [Accessibilité : PDF d'instructions de base](https://www.accede-web.com/wp-content/uploads/notice-accessibilite-html-css-javascript.pdf)   
