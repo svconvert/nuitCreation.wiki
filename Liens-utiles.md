@@ -7,4 +7,6 @@
 [Placeholder : créer des images de test](https://placeholder.com/)   
 [Whimsical : outils pour faire des organigrammes](https://whimsical.co)   
 [Visual Studio Code : éditeur de code](https://code.visualstudio.com/)   
-[Accessibilité : PDF d'instructions de base](https://www.accede-web.com/wp-content/uploads/notice-accessibilite-html-css-javascript.pdf
+[Accessibilité : PDF d'instructions de base](https://www.accede-web.com/wp-content/uploads/notice-accessibilite-html-css-javascript.pdf)   
+[W3School : bon outil pour apprendre et tester css](https://www.w3schools.com)   
+[W3School : Tester du code HTML - CSS - javascript](https://codepen.io/)
