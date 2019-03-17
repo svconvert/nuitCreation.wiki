@@ -5,6 +5,7 @@
 [Projet Nuit de la création](https://github.com/svconvert/nuitCreation/projects/1)   
 [Documentation markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)   
 [Placeholder : créer des images de test](https://placeholder.com/)   
+[ColorPicker : pipette couleurs hexa ou rgb](https://www.w3schools.com/colors/colors_picker.asp)   
 [Iconfinder : créer des icônes (notamment le favicon](https://www.iconfinder.com)   
 [Whimsical : outils pour faire des organigrammes](https://whimsical.co)   
 [Visual Studio Code : éditeur de code](https://code.visualstudio.com/)   
