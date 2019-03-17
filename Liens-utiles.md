@@ -5,4 +5,5 @@
 [Projet Nuit de la création](https://github.com/svconvert/nuitCreation/projects/1)   
 [Documentation markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)   
 [Placeholder : créer des images de test](https://placeholder.com/)   
-[Whimsical : outils pour faire des organigrammes](https://whimsical.co)
+[Whimsical : outils pour faire des organigrammes](https://whimsical.co)   
+[Visual Studio Code : Editeur de code](https://code.visualstudio.com/)
