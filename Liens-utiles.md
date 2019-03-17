@@ -12,4 +12,5 @@
 [Accessibilité : PDF d'instructions de base](https://www.accede-web.com/wp-content/uploads/notice-accessibilite-html-css-javascript.pdf)   
 [W3School : bon outil pour apprendre et tester css](https://www.w3schools.com)   
 [W3School : Tester du code HTML - CSS - javascript](https://codepen.io/)   
-[Lorem Ipsum](https://fr.lipsum.com/)
+[Lorem Ipsum](https://fr.lipsum.com/)   
+[Can I use ? Vérifier la compatibilité du html ou du css](https://caniuse.com)   
