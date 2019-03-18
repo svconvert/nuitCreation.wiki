@@ -1,0 +1,17 @@
+# I- Accueil - Présentation - Distribution des rôles
+## I1- Présentations
+### 1- Présentations rapides 
+- de la structure et des technologies présentes dans un site internet.    
+[Voir le croquis](https://whimsical.co/DcuLfCQssJUsrGqrW4Wa1R),    
+- des différents rôles des personnes qui montent ensemble un site internet (chef de projet, codeur, designer, photographes, rédacteurs, ....)   
+### 2- Distribution des rôles   
+- 2 à 4 chefs de projet
+- 6 à 8 reporters
+- 6 à 8 codeurs
+### 3- Présentation de gitHub
+Nous allons tous utiliser gitHub, il faut prévoir une branche pour chacun de nos 3 rôles.   
+Fonctionnement des cards et du projet, prise en main par l'équipe chef de projet.
+## I2- Brainstorming
+Réfléchir tous ensemble au résultat que l'on veut obtenir, sur le fond (attention, contenu respectueux) et sur la forme = présentation du canevas proposé.   
+Les équipes Reportage et chef de projets créent des cards pour le travail de reportage et évaluent la durée de chaque intervention. L'équipe reporters part en exploration
+  
