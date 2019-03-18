@@ -14,3 +14,4 @@
 [W3School : Tester du code HTML - CSS - javascript](https://codepen.io/)   
 [Lorem Ipsum](https://fr.lipsum.com/)   
 [Can I use ? Vérifier la compatibilité du html ou du css](https://caniuse.com)   
+[HTML5 ? Sémantique ressources](https://www.w3schools.com/html/html5_semantic_elements.asp)   
