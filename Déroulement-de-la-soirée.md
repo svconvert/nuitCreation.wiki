@@ -12,6 +12,6 @@
 Nous allons tous utiliser gitHub, il faut prévoir une branche pour chacun de nos 3 rôles.   
 Fonctionnement des cards et du projet, prise en main par l'équipe chef de projet.
 ## I2- Brainstorming
-Réfléchir tous ensemble au résultat que l'on veut obtenir, sur le fond (attention, contenu respectueux) et sur la forme = présentation du canevas proposé.   
-Les équipes Reportage et chef de projets créent des cards pour le travail de reportage et évaluent la durée de chaque intervention. L'équipe reporters part en exploration
+Réfléchir tous ensemble au résultat que l'on veut obtenir, sur le fond (= attention, contenu respectueux) et sur la forme (= présentation du canevas proposé).   
+Les équipes Reportage et Chef de projets créent des cards pour le travail de reportage et évaluent la durée de chaque intervention. L'équipe reporters part en exploration
   
