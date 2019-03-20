@@ -23,8 +23,8 @@ Mise en page de notre page HTML
 - Présentation de javascript 
 - Introduction à la gestion des couleurs en hexadécimal
 ## IV Suite et fin du projet à la demande
-Intégration au fur et à mesure du travail des reporters, recadrage des images, ajout du texte et des images dans le projet branche "reporters"   
-Création d'autres pages de contenu en fonction des envies des élèves.   
-Création d'une partie "A propos"   
-Création d'un formulaire de contact avec lequel on peut jouer en javascript.
+- Intégration au fur et à mesure du travail des reporters, recadrage des images, ajout du texte et des images dans le projet branche "reporters"   
+- Création d'autres pages de contenu en fonction des envies des élèves.   
+- Création d'une partie "A propos"   
+- Création d'un formulaire de contact avec lequel on peut jouer en javascript.
   
