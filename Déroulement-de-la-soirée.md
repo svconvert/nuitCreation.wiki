@@ -1,5 +1,4 @@
 ## I- Accueil - Présentation - Distribution des rôles
-## I- Présentations
 ### 1- Présentations rapides 
 - de la structure et des technologies présentes dans un site internet.    
 [Voir le croquis](https://whimsical.co/DcuLfCQssJUsrGqrW4Wa1R),    
