@@ -13,5 +13,16 @@ Nous allons tous utiliser gitHub, il faut prévoir une branche pour chacun de no
 Fonctionnement des cards et du projet, prise en main par l'équipe chef de projet.
 ## I2- Brainstorming
 Réfléchir tous ensemble au résultat que l'on veut obtenir, sur le fond (= attention, contenu respectueux) et sur la forme (= présentation du canevas proposé).   
-Les équipes Reportage et Chef de projets créent des cards pour le travail de reportage et évaluent la durée de chaque intervention. L'équipe reporters part en exploration
+Les équipes Reportage et Chef de projets créent des cards pour le travail de reportage et évaluent la durée de chaque intervention. L'équipe reporters part en exploration.
+## I3- Lancement de l'équipe de développement
+### Présentation HTML
+Création du squelette HTML de notre page index.html
+### Présentation CSS
+Mise en page de notre page HTML
+### Suite du projet à la demande
+Intégration au fur et à mesure du travail des reporters, recadrage des images, ajout du texte et des images dans le projet branche "reporters"
+Création d'autres pages de contenu en fonction des envies des élèves.
+### Prévu en plus :
+- Présentation de 3 onglets des outils de développement (Elements, Console et Network)
+- Présentation de javascript 
   
