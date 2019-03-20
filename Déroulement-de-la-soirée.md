@@ -1,5 +1,5 @@
-# I- Accueil - Présentation - Distribution des rôles
-## I1- Présentations
+## I- Accueil - Présentation - Distribution des rôles
+## I- Présentations
 ### 1- Présentations rapides 
 - de la structure et des technologies présentes dans un site internet.    
 [Voir le croquis](https://whimsical.co/DcuLfCQssJUsrGqrW4Wa1R),    
@@ -11,10 +11,10 @@
 ### 3- Présentation de gitHub
 Nous allons tous utiliser gitHub, il faut prévoir une branche pour chacun de nos 3 rôles.   
 Fonctionnement des cards et du projet, prise en main par l'équipe chef de projet.
-## I2- Brainstorming
+## II- Brainstorming
 Réfléchir tous ensemble au résultat que l'on veut obtenir, sur le fond (= attention, contenu respectueux) et sur la forme (= présentation du canevas proposé).   
 Les équipes Reportage et Chef de projets créent des cards pour le travail de reportage et évaluent la durée de chaque intervention. L'équipe reporters part en exploration.
-## I3- Lancement de l'équipe de développement
+## III- Lancement de l'équipe de développement
 ### Présentation HTML
 Création du squelette HTML de notre page index.html
 ### Présentation CSS
@@ -23,7 +23,7 @@ Mise en page de notre page HTML
 - Présentation de 3 onglets des outils de développement (Elements, Console et Network)
 - Présentation de javascript 
 - Introduction à la gestion des couleurs en hexadécimal
-### Suite et fin du projet à la demande
+## IV Suite et fin du projet à la demande
 Intégration au fur et à mesure du travail des reporters, recadrage des images, ajout du texte et des images dans le projet branche "reporters"
 Création d'autres pages de contenu en fonction des envies des élèves.
 
