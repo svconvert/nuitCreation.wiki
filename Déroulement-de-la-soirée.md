@@ -25,4 +25,5 @@ Création d'autres pages de contenu en fonction des envies des élèves.
 ### Prévu en plus :
 - Présentation de 3 onglets des outils de développement (Elements, Console et Network)
 - Présentation de javascript 
+- Introduction à la gestion des couleurs en hexadécimal
   
