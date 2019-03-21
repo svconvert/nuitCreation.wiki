@@ -8,10 +8,10 @@
 - 6 à 8 reporters
 - 6 à 8 codeurs
 ### 3- Présentation de gitHub
-Nous allons tous utiliser gitHub, il faut prévoir une branche pour chacun de nos 3 rôles.   
+Nous allons tous utiliser gitHub, il faut une branche pour chacun de nos 3 rôles.   
 Fonctionnement des cards et du projet, prise en main par l'équipe chef de projet.
 ## II- Brainstorming
-Réfléchir tous ensemble au résultat que l'on veut obtenir, sur le fond (= attention, contenu respectueux) et sur la forme (= présentation du (canevas proposé)[https://www.w3schools.com/w3css/tryw3css_templates_architect.htm]).   
+Réfléchir tous ensemble au résultat que l'on veut obtenir, sur le fond (= attention, contenu respectueux) et sur la forme (= présentation du [canevas proposé](https://www.w3schools.com/w3css/tryw3css_templates_architect.htm)).   
 Les équipes Reportage et Chef de projets créent des cards pour le travail de reportage et évaluent la durée de chaque intervention. L'équipe reporters part en exploration.
 ## III- Lancement de l'équipe de développement
 ### Présentation HTML
