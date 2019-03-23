@@ -11,14 +11,18 @@ Passer dans une feuille de styles.
 Le tag `div` sert souvent de conteneur   
 Positionner un tag   
 `position: relative ou fixed`   
-`width`, `z-index`, `background-color`   
+`width`, `top`, `bottom`, `z-index`, `background-color`   
 Utiliser les outils du développeur pour voir ce que l'on fait en temps réel.
 
 ## IV- Styler les blocs de chaque création
+`float: left ou right`
+`width` en %
+`padding` `margin`
 
 ## V- Voir le résultat sur mon portable.
 Gasp ! Ça ne va pas du tout !   
 On va arranger ça avec les media queries.   
+`@media all and (max-width: 480px)`
 
 ## VI- Champs libre pour modifier le look de notre page.
 
