@@ -10,14 +10,14 @@ Il existe des balises pour indiquer pleins de choses différentes. Cette [page](
 
 Voici un exemple de page le plus simple qu'on puisse imaginer, qui affiche tres simplement une page ayant pour pour titre "Ma page de test" et comme contenu la phrase "Salut à tous!"
 
-`<!DOCTYPE html>`
-`<html>`
-  `<head>`
-    `<meta charset="utf-8">`
-    `<title>Ma page de test</title>`
-  `</head>`
-  `<body>`
-    `<p>Salut à tous!</p>`
-  `</body>`
-`</html>`
+`<!DOCTYPE html>`   
+`<html>`   
+  `<head>`   
+    `<meta charset="utf-8">`   
+    `<title>Ma page de test</title>`   
+  `</head>`   
+  `<body>`   
+    `<p>Salut à tous!</p>`   
+  `</body>`   
+`</html>`   
 
