@@ -14,13 +14,15 @@ Il existe des balises pour indiquer beaucoup de choses différentes. Cette [page
 
 Il est bien sûr possible d'empiler les différentes balises comme dans cet exemple:
 
-`<p>Ce projet est <em>vraiment</em> int&acuteressant</p>`
+`<p>Ce projet est <em>vraiment</em> int&eacuteressant</p>`
 
 A l'intérieur de ce paragraphe, je souhaite mettre en avant le mot "vraiment" en utilisant la balise `<em>` (em = emphasize = mettre en avant). J'ai donc introduit une balise ouvrante `<em>` alors que je n'ai pas encore fermé la balise `<p>`. 
 
+Comme certains caractères ont un sens particulier en HTML, par exemple le caractère `<` qui est utilisé pour les balises, il faut trouver un moyen de différencier l'usage de ce caractère pour une balise ou simplement pour l'utiliser dans un contenu. On appelle cela gérer les caractères spéciaux. Voici une [liste](https://www.scriptol.fr/creation-site-web/accents-html.php) des caractères spéciaux et la façon de les gérer en HTML5. C'est pour cette raison que dans l'exemple précédent, on a remplacé le e accent aigü par `&eacute`
+
 Pour votre culture, sachez que, informatiquement, l'analyse d'un fichier HTML, notamment le compte/décompte des balises ouvrantes et fermantes mène a une structure de données de type arbre, et le contenu est au niveau des feuilles de l'arbre. C'est le rôle du navigateur Web de créer cet arbre et de l'utiliser pour afficher correctement le contenu.
 
-# Un exemple de page très simple
+# Un premier exemple de page très simple
 
 Voici un exemple de page le plus simple qu'on puisse imaginer, qui affiche tres simplement une page ayant pour pour titre "Ma page de test" et comme contenu la phrase "Salut à tous!"
 
@@ -34,10 +36,25 @@ Voici un exemple de page le plus simple qu'on puisse imaginer, qui affiche tres 
     `<p>Salut à tous!</p>`   
   `</body>`   
 `</html>`   
+
+## Balise `<html>`
 Toute page HTML commence par une balise ouvrante `<html>` et se termine par la balise fermante correspondante `</html>`
+
+## Balise `<head>`
 Le contenu de la balise `<head>` permet de définir des infos qui ne vont pas être affichées mais qui seront utiles principalement:
 *  pour les moteurs de recherche pour référencer la page, 
 *  par le navigateur pour connaitre les conventions utilisées, les liens vers les feuilles de style CSS
 
-La balise `<body>` contient le contenu à afficher avec toutes les balises définissant la structuration du contenu.
+## Balise `<body>`
+La balise `<body>` contient le contenu à afficher. Bien sûr, le contenu lui même est structuré par de multiples sous-balises permettant d'expliquer auw navigateurs Web comment afficher le contenu, quel importance donner à tel cadre, à tel mot... 
+
+# HTML 5: vers plus de sémantique
+
+Au début de HTML, les balises permettait de donner des indications sur la manière d'afficher le contenu, mais sans donner d'information sur la nature/le rôle du contenu. Au lieu de dire "Cette partie c'est ma barre de navigation" et ensuite de spécifier éventuellement comment afficher cette barre de navigation, on disait simplement directement, avec des balises HTML adaptées "Affiche ce texte en haut, sur 5 cases et avec le texte en gras". Le résultat est le même mais on a perdu une information "sémantique" ("Cette partie est une barre de navigation"), qui aurait pu etre utile au navigateur et surtout aux moteurs de recherche.
+
+En attribuant un rôle à chaque partie du contenu grâce au HTML5 sémantique, nous pouvons rendre la page beaucoup plus claire et plus facile à indexer pour les moteurs de recherche. Pour ce nouveau standard, des balises sémantiques ont été introduites, qui permettent de dissocier:
+* la nature des différentes parties du document, l'information sémantique
+* du style et de la mise en forme, qui pourra même être externalisée dans le CSS
+
+
 
