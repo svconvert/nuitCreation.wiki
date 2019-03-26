@@ -22,6 +22,10 @@ Comme certains caractères ont un sens particulier en HTML, par exemple le carac
 
 Pour votre culture, sachez que, informatiquement, l'analyse d'un fichier HTML, notamment le compte/décompte des balises ouvrantes et fermantes mène a une structure de données de type arbre, et le contenu est au niveau des feuilles de l'arbre. C'est le rôle du navigateur Web de créer cet arbre et de l'utiliser pour afficher correctement le contenu.
 
+## Attributs de balise
+
+
+
 # Un premier exemple de page très simple
 
 Voici un exemple de page le plus simple qu'on puisse imaginer, qui affiche tres simplement une page ayant pour pour titre "Ma page de test" et comme contenu la phrase "Salut à tous!"
@@ -31,6 +35,7 @@ Voici un exemple de page le plus simple qu'on puisse imaginer, qui affiche tres 
   `<head>`   
     `<meta charset="utf-8">`   
     `<title>Ma page de test</title>`   
+    `<link rel="stylesheet" href="style.css">`  
   `</head>`   
   `<body>`   
     `<p>Salut à tous!</p>`   
@@ -65,7 +70,17 @@ Ce sont les balises suivantes:
 
 ![](https://github.com/svconvert/nuitCreation/blob/master/html5-semantique-finale-kalicube.png)
 
-# Ancres et liens
+# Formatter du texte
+
+## Titres et niveaux de titres
+## Listes
+## Mise en forme: gras, italique et souligné
+
+
+# Afficher des images
+
+
+# Créer des liens hypertext
 
 Une ancre permet d'associer du contenu à d'autre contenus, d'autres références. La balise qui permet de baliser du contenu comme ancre est `<a>`
 
@@ -84,6 +99,7 @@ Une ancre permet d'associer du contenu à d'autre contenus, d'autres référence
    `title="Lien vers la page suivante">Suivant</a>.`   
 `</p>`   
 
+<a href="mailto:toto@gmail.com">Envoyer un email à Toto</a>
 
 
 
