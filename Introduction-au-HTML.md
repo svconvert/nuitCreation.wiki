@@ -56,5 +56,7 @@ En attribuant un rôle à chaque partie du contenu grâce au HTML5 sémantique, 
 * la nature des différentes parties du document, l'information sémantique
 * du style et de la mise en forme, qui pourra même être externalisée dans le CSS
 
+![](https://github.com/svconvert/nuitCreation/blob/master/html5-semantique-finale-kalicube.png)
+
 
 
