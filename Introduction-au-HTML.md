@@ -56,7 +56,35 @@ En attribuant un rôle à chaque partie du contenu grâce au HTML5 sémantique, 
 * la nature des différentes parties du document, l'information sémantique
 * du style et de la mise en forme, qui pourra même être externalisée dans le CSS
 
+Ce sont les balises suivantes:
+* <body>
+* <main>
+* <nav>
+* <section>
+* <aside>
+
 ![](https://github.com/svconvert/nuitCreation/blob/master/html5-semantique-finale-kalicube.png)
+
+# Ancres et liens
+
+Une ancre permet d'associer du contenu à d'autre contenus, d'autres références. La balise qui permet de baliser du contenu comme ancre est `<a>`
+
+`<p>Je crée un lien vers le site Web du lycée`   
+`<a href="https://lyceejeanrenou-lareole.net/"`   
+   `title="Lien vers le site du lycée">Page web du lycée Jean Renou</a>.`   
+`</p>`    
+
+`<p>Je peux aussi référencer un document PDF stocké dans mon dépôt GitHub`
+`<a href="images/doc.pdf"`
+   `title="Lien vers une ressource PDF de mon site">Lien vers mon devoir de philo</a>.`
+`</p>`
+
+`<p>Je peux aussi référencer une autre page de mon site stockée dans mon dépôt GitHub`   
+`<a href="images/page3.html"`   
+   `title="Lien vers la page suivante">Suivant</a>.`   
+`</p>`   
+
+
 
 
 
