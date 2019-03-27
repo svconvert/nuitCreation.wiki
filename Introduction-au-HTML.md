@@ -138,34 +138,62 @@ même si l'affichage sera probablement identique. Dans le premier cas, le naviga
 ## Listes
 
 Il existe 3 types de listes:
-* listes ordonnées <ol> (ol = ordered list)
-* listes non ordonnées <ul> (ul = unordered list)
-* listes de description <dl> (dl = description list)
+* listes ordonnées `<ol>` (ol = ordered list)
+* listes non ordonnées `<ul>` (ul = unordered list)
+* listes de description `<dl>` (dl = description list)
 
 ### Liste non ordonnée
 
 Dans ce cas, l'ordre des éléments n'a pas d'importance particulière. C'est par exemple le cas pour une liste de courses comme celle ci:
-`<ul>`
-  `<li>lait</li>`
-  `<li>oeufs</li>`
-  `<li>pain</li>`
-  `<li>jus de fruit</li>`
-`</ul>`
+
+`<ul>`   
+  `<li>lait</li>`   
+  `<li>oeufs</li>`   
+  `<li>pain</li>`   
+  `<li>jus de fruit</li>`   
+`</ul>`      
+
+Cela donne:
+
+<ul>  
+  <li>lait</li>   
+  <li>oeufs</li>   
+  <li>pain</li>
+  <li>jus de fruit</li>
+</ul>
+
+
 En utilisant la balise `<ul>` vous donnez de l'information sémantique au navigateur, mais vous n'indiquez pas précisément comment doit etre affichée la liste: avec des points, de petites étoiles rouge... Cela pourra être fait proprement dans le CSS.
 
 ### Liste ordonnée
 
 Il faut utiliser `<ol>` quand l'ordre des éléments a une importance. 
-`<ol>`   
-  `<li>Va jusqu'au rond-point</li>`   
+
+`<ol>`      
+  `<li>Va jusqu'au rond-point</li>`    
   `<li>Prends la deuxième sortie</li>`   
   `<li>Continue tout droit jusqu'au prochain carrefour</li>`   
   `<li>Prends à gauche</li>`   
   `<li>Le supermarché sera 200 mètres plus loin sur ta droite</li>`   
 `</ol>`   
+
+Cela donne
+
+<ol>   
+  <li>Va jusqu'au rond-point</li>   
+  <li>Prends la deuxième sortie</li>
+  <li>Continue tout droit jusqu'au prochain carrefour</li> 
+  <li>Prends à gauche</li>   
+  <li>Le supermarché sera 200 mètres plus loin sur ta droite</li>   
+</ol>
+
 En utilisant la balise `<ol>` vous donnez de l'information sémantique au navigateur (cette liste est une liste ordonnée), mais vous n'indiquez pas précisément comment doit etre affichée la liste ordonnée: avec 1) 2) 3), i) ii) iii), a) b) c)... Cela pourra être fait proprement dans le CSS.
 
 ### Liste descriptive
+
+C'est un type de liste un peu différent, correspondant à une énumération descriptive. Pour chaque élément de la liste, il y a deux balises supplémentaire à utiliser:
+* `<dt>` qui encapsule le terme qui va être décrit
+* `<dd>` qui encapsule la description associée au terme
 
 `<dl>`  
   `<dt>Limites physiques</dt>`  
@@ -188,6 +216,32 @@ Ce qui donne:
 
 ## Mise en forme: gras, italique et souligné
 
+Comme on essaie de faire du HTML sémantique, en toute logique, on ne devrait plus donner des indications de police dans le HTML, mais donner de l'information sémantique avec des indications de style à part dans la feuille CSS. 
+
+ Petit rappel explicatif des différentes balises :
+*   `<i> `: Indique une portion de texte "décalée" du contenu principal (par défaut en italique)
+*   `<b>` : Indique un texte mis en valeur différemment (par défaut en gras)
+*   `<em>` : Indique une portion de texte affectée par une emphase.
+*   `<strong>` : Indique une mise en exergue plus forte (renforcement)
+
+
+La confusion réside dans le fait que les navigateurs ont en règle générale adopté un rendu italique pour la balise `<em>` et une mise en gras pour la balise `<strong>`. Or, ce choix conventionnel des navigateurs ne repose sur aucune règle établie : dans le futur, ils pourraient très bien décider d'afficher `<strong>` en taille de caractère agrandie ou `<em>` avec un retrait à gauche et en couleur, etc.
+
+Il faut reconnaître que les balises `<i> `et `<b>` n'apportent aucun sens (sémantique) au document contrairement aux éléments `<strong>` et `<em>` qui sont des mises en exergue. Or il faut bien comprendre qu'une mise en italique et une mise en gras n'implique pas forcément que le texte doit être plus important. Si c'est souvent le cas, il ne faut pas penser que les balises sont équivalentes.
+
+Dans la plupart des cas, les balises `<i> `et `<b>` sont utilisés pour donner de l'importance au texte, de façon visuelle. L'emploi des balises `<strong>` et `<em>` est donc tout à fait pertinent selon la force que l'on veut conférer au texte déterminé.
+
+Par contre, il ne faut pas préjuger du rendu que va choisir le navigateur. Il est préférable de préciser la mise en forme désirée via les styles CSS (`font-style: italic` et `font-weight: bold`). Selon les autres cas, et selon le sens donné à l'élément, les balises `<dfn>`, `<var>`, `<cite>`, `<samp>`, `<code>` ou  `<span>` sont bien plus pertinentes.
+
+## Mise en forme "customisée": balises `<div>` et `<span>`
+
+Les éléments `<div>` et `<span>`, en conjonction avec les attributs `id` et `class`, offrent un mécanisme générique qui rajoute de la structure aux documents. Ces éléments définissent le contenu comme étant en-ligne `<span>` ou de bloc `<div>` mais n'imposent aucune autre expression de présentation sur le contenu. Ainsi, les auteurs peuvent utiliser ceux-ci en conjonction avec les feuilles de style, l'attribut lang, etc., pour exploiter HTML selon leurs besoins et leurs goûts propres.
+
+Dans le HTML:
+`<p>Un texte affiché <span class="italique">en italique</span></p>`
+
+et dans le CSS
+`.italique {font-style: italic;}`
 
 # Afficher des images
 
