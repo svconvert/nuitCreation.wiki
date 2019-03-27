@@ -1,7 +1,7 @@
 Les outils de développement sont une aide indispensable aux développeurs web contenue dans à peu près tous les navigateurs.
 * Dans Chrome, cliquer sur le menu (Le cercle avec 3 points alignés verticalement en haut à droite), puis sur "Plus d'outils", puis sur "Outils de développement" (ou `CTRL + MAJ + I`)
 * Dans Firefox,  cliquer sur le menu (Le carré avec 3 tirets alignés horizontalement en haut à droite), puis sur "Développement Web", puis sur "Outils de développement" (ou `CTRL + MAJ + I`)
-* Dans IE, cliquer sur le menu (la roue dentée en haut à droite), puis sur "Outils de développement" (`F12`)
+* Dans IE, cliquer sur le menu (la roue dentée en haut à droite), puis sur "Outils de développement" (ou `F12`)
 
 1. Le premier onglet des outils qui nous intéresse, c'est l'onglet `Elements` dans Chrome, `Inspecteur` dans Firefox et `Explorateur DOM` dans IE. (Sigh !)   
 Cliquer sur l'icône tout à gauche du menu de l'onglet, puis sur un élément de la page HTML. Le code de la page s'affiche dans l'onglet et les code de l'élément activé par le clic est sélectionné. Dans la partie droite des outils de développement, on voit tous les styles appliqués à l'élément sélectionné. (Très utile si vous voulez copier un style sur un site qui vous plaît). Vous pouvez alors, et c'est là que ça devient magique, modifier le code, ou les styles. Vous apprendrez beaucoup en activant/désactivant des styles, en modifiant des balises, ... Dès que vous êtes perdus, un rechargement de la page annule toutes vos modifications. (Modification locale, bien entendu) 
