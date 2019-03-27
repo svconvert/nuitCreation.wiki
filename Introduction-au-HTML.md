@@ -62,23 +62,81 @@ En attribuant un rôle à chaque partie du contenu grâce au HTML5 sémantique, 
 * du style et de la mise en forme, qui pourra même être externalisée dans le CSS
 
 Ce sont les balises suivantes:
-* <body>
-* <main>
-* <nav>
-* <section>
-* <aside>
+* `<body>`
+* `<main>`
+* `<nav>`
+* `<section>`
+* `<aside>`
 
 ![](https://github.com/svconvert/nuitCreation/blob/master/html5-semantique-finale-kalicube.png)
 
 # Formatter du texte
 
 ## Titres et niveaux de titres
+
+Les titres sont encapsulés par des balises "headings"  `<hN>Titre</hN>` (h pour heading) avec un chiffre N indiquant le niveau de titre, de 1 à 6: 1 indique un très gros titre, 6 un petit sous titre.
+
+`<h1>Titre très important</h1>`
+
+
+`<h6>Petit sous-titre quelque part dans le document</h6>`
+
+Typiquement, un document structuré, un peu à la manière de vos plans de disserte, ressemble à cela:
+
+`<h1>Le transhumanisme</h1>`
+
+`<p>Par Raymond Kurzweil</p>`
+
+`<h2>Chapter 1: La mort, c'est pas cool</h2>`
+
+`<p>Ca serait sympa de ne plus mourir, non?</p>`
+
+`<h2>Chapter 2: Et si on utilisait la science pour arrêter de mourir?</h2>`
+
+`<p>Les avancées technologiques nous permettraient peut-être d'être immortels</p>`
+
+`<h3>Les mutations génétiques</h3>`
+
+`<p>J'ai entendu parler d'une révolution technologique appelée CRISPR-Cas9 qui pourrait bien nous aider à lutter contre la mort et le vieillissement</p>`
+
+Toujours en lien avec cette idée d'introduire de la sémantique dans la description, mieux vaut utiliser les balises de titre <h1> plutôt que d'indiquer directement comment doit apparaitre ce titre
+
+Ceci:
+`<h1>Ceci est un titre de haut niveau</h1>`
+est mieux que cela:
+`<span style="font-size: 32px; margin: 21px 0;">Ceci est un titre de haut niveau</span>`
+même si l'affichage sera probablement identique. Dans le premier cas, le navigateur dispose d'une information supplémentaire sur la façon dont il doit considérer le contenu texte "Ceci est un titre de haut niveau".
+
 ## Listes
 ## Mise en forme: gras, italique et souligné
 
 
 # Afficher des images
 
+La syntaxe est la suivante:
+
+`<img src="images/mon_image.jpg"`
+     `alt="Mince... mon image ne s'affiche pas"`
+     `width="400"`
+     `height="341"`
+     `title="Une super image">`
+
+Les attributs ont le sens suivant:
+* `src`: URL de l'image à afficher
+* `alt`: texte à afficher à la place de l'image au cas où le navigateur ne parviant pas à afficher l'image
+* `width` et `height`: dimensions de l'image à afficher
+* `title`: texte qui va apparaitre quand on passe la souris sur l'image... pas recommandé
+
+Si vous souhaitez présenter cette image sous la forme d'une figure avec une légende, vous pouvez utiliser la nouvelle balise HTML5 `<figure>`:
+
+`<figure>`
+  `<img src="images/mon_image.jpg"`
+       `alt="Mince... mon image ne s'affiche pas"`
+       `width="400"`
+       `height="341">`
+
+  `<figcaption>Une super image.</figcaption>`
+`</figure>`
 
 # Créer des liens hypertext
 
@@ -99,7 +157,7 @@ Une ancre permet d'associer du contenu à d'autre contenus, d'autres référence
    `title="Lien vers la page suivante">Suivant</a>.`   
 `</p>`   
 
-<a href="mailto:toto@gmail.com">Envoyer un email à Toto</a>
+`<a href="mailto:toto@gmail.com">Envoyer un email à Toto</a>`
 
 
 
