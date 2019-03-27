@@ -12,7 +12,8 @@
    
 **Ressources outils**   
 [Visual Studio Code : éditeur de code](https://code.visualstudio.com/)   
-[Placeholder : créer des images de test](https://placeholder.com/)    
+[Placeholder : créer des images de test](https://placeholder.com/) 
+_Exemple_ : `https://via.placeholder.com/500x333.png/4286f4/3b4149?text=Lycee+Jean+Renou+2019`   
 [ColorPicker : pipette couleurs hexa ou rgb](https://www.w3schools.com/colors/colors_picker.asp)   
 [Iconfinder : créer des icônes (notamment le favicon](https://www.iconfinder.com)   
 [Whimsical : outils pour faire des organigrammes](https://whimsical.co)   
