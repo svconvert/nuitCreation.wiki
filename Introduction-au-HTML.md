@@ -24,7 +24,15 @@ Pour votre culture, sachez que, informatiquement, l'analyse d'un fichier HTML, n
 
 ## Attributs de balise
 
+Les balises peuvent avoir des attributs, avec la syntaxe suivante:
 
+`<nom_de_balise attribut="toto"> </nom_de_balise>`
+
+Voici quelques exemples:
+
+`<p class="ma_classe">Le contenu</p>`: un attribut `class` est ajouté à la balise de paragraphe. Nous verrons que cet attribut permet d'associer un style particulier à ce paragraphe.
+
+`<a href="https://www.qwant.com/?l=fr" title="Aller sur le site de Qwant">Lien vers le moteur de recherche Qwant.</a>`: un attribut `href` est associé à la balise d'ancre pour indiquer que cette ancre permet de définir un lien hyper text vers l'URL `https://www.qwant.com/?l=fr`
 
 # Un premier exemple de page très simple
 
@@ -128,6 +136,56 @@ est mieux que cela:
 même si l'affichage sera probablement identique. Dans le premier cas, le navigateur dispose d'une information supplémentaire sur la façon dont il doit considérer le contenu texte "Ceci est un titre de haut niveau".
 
 ## Listes
+
+Il existe 3 types de listes:
+* listes ordonnées <ol> (ol = ordered list)
+* listes non ordonnées <ul> (ul = unordered list)
+* listes de description <dl> (dl = description list)
+
+### Liste non ordonnée
+
+Dans ce cas, l'ordre des éléments n'a pas d'importance particulière. C'est par exemple le cas pour une liste de courses comme celle ci:
+`<ul>`
+  `<li>lait</li>`
+  `<li>oeufs</li>`
+  `<li>pain</li>`
+  `<li>jus de fruit</li>`
+`</ul>`
+En utilisant la balise `<ul>` vous donnez de l'information sémantique au navigateur, mais vous n'indiquez pas précisément comment doit etre affichée la liste: avec des points, de petites étoiles rouge... Cela pourra être fait proprement dans le CSS.
+
+### Liste ordonnée
+
+Il faut utiliser `<ol>` quand l'ordre des éléments a une importance. 
+`<ol>`   
+  `<li>Va jusqu'au rond-point</li>`   
+  `<li>Prends la deuxième sortie</li>`   
+  `<li>Continue tout droit jusqu'au prochain carrefour</li>`   
+  `<li>Prends à gauche</li>`   
+  `<li>Le supermarché sera 200 mètres plus loin sur ta droite</li>`   
+`</ol>`   
+En utilisant la balise `<ol>` vous donnez de l'information sémantique au navigateur (cette liste est une liste ordonnée), mais vous n'indiquez pas précisément comment doit etre affichée la liste ordonnée: avec 1) 2) 3), i) ii) iii), a) b) c)... Cela pourra être fait proprement dans le CSS.
+
+### Liste descriptive
+
+`<dl>`  
+  `<dt>Limites physiques</dt>`  
+  `<dd>L'humain vieillit, peut être malade, meurt, a des performances physiques limitées</dd>`
+  `<dt>Limites émotionnelles</dt>`  
+  `<dd>L'humain est sujet à la dépression, l'angoisse, la colère.</dd>`  
+  `<dt>Limites intellectuelles</dt>`  
+  `<dd>L'humain est très mauvais pour mémoriser de grandes quantités de données chiffrées, pour analyser des gros volumes de données complexes et hétérogènes. L'humain a de nombreux biais cognitifs.</dd>`  
+`</dl>`
+
+Ce qui donne:
+<dl>  
+  <dt>Limites physiques</dt>  
+  <dd>L'humain vieillit, peut être malade, meurt, a des performances physiques limitées</dd>
+  <dt>Limites émotionnelles</dt>  
+  <dd>L'humain est sujet à la dépression, l'angoisse, la colère.</dd>
+  <dt>Limites intellectuelles</dt>
+  <dd>L'humain est très mauvais pour mémoriser de grandes quantités de données chiffrées, pour analyser des gros volumes de données complexes et hétérogènes. L'humain a de nombreux biais cognitifs.</dd>  
+</dl>
+
 ## Mise en forme: gras, italique et souligné
 
 
