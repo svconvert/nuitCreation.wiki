@@ -97,14 +97,34 @@ Typiquement, un document structuré, un peu à la manière de vos plans de disse
 
 `<h3>Les mutations génétiques</h3>`
 
-`<p>J'ai entendu parler d'une révolution technologique appelée CRISPR-Cas9 qui pourrait bien nous aider à lutter contre la mort et le vieillissement</p>`
+Cela donne:
 
-Toujours en lien avec cette idée d'introduire de la sémantique dans la description, mieux vaut utiliser les balises de titre <h1> plutôt que d'indiquer directement comment doit apparaitre ce titre
+<h1>Le transhumanisme</h1>
+
+<p>Par Raymond Kurzweil</p>
+
+<h2>Chapter 1: La mort, c'est pas cool</h2>
+
+<p>Ca serait sympa de ne plus mourir, non?</p>
+
+<h2>Chapter 2: Et si on utilisait la science pour arrêter de mourir?</h2>
+
+<p>Les avancées technologiques nous permettraient peut-être d'être immortels</p>
+
+<h3>Les mutations génétiques</h3>
+
+<p>J'ai entendu parler d'une révolution technologique appelée CRISPR-Cas9 qui pourrait bien nous aider à lutter contre la mort et le vieillissement</p>
+
+Toujours en lien avec cette idée d'introduire de la sémantique dans la description, mieux vaut utiliser les balises de titre `<h1>` plutôt que d'indiquer directement comment doit apparaitre ce titre
 
 Ceci:
+
 `<h1>Ceci est un titre de haut niveau</h1>`
+
 est mieux que cela:
+
 `<span style="font-size: 32px; margin: 21px 0;">Ceci est un titre de haut niveau</span>`
+
 même si l'affichage sera probablement identique. Dans le premier cas, le navigateur dispose d'une information supplémentaire sur la façon dont il doit considérer le contenu texte "Ceci est un titre de haut niveau".
 
 ## Listes
