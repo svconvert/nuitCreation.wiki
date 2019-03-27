@@ -40,3 +40,8 @@ document.getElementById("contenu").innerHTML = "Mon nouveau texte";
 // ou si le bouton est un élément de formulaire <button> <imput> ...
 document.getElementById("element").value = "Mon nouveau texte";
 ```
+
+# Pour aller plus loin
+
+1. [W3School.com](https://www.w3schools.com/jsref) un site qui permet de tester du code fonctionnel de façon ludique
+2. OpenClassRooms propose toute une sélection de cours dont plusieurs sur [Javascript](https://openclassrooms.com/fr/search?page=1&query=javascript)
