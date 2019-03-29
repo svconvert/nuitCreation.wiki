@@ -8,6 +8,12 @@ Nous pourrons également utiliser l'[outil de gestion de projet](https://github.
 
 1. Créer un compte [GitHub](https://github.com/)
 2. Installer git : suivre cette [procédure](https://fr.atlassian.com/git/tutorials/install-git#windows), jusqu'à l'étape 4.
+2bis. Si problème de ssh procédure :
+```
+ssh-keygen -t rsa -b 4096 -C "s.convert@free.fr"   
+eval $(ssh-agent -s)   
+ssh-add ~/.ssh/id_rsa
+```
 3. Récupérer le dépôt de notre projet : dans un terminal de commande, naviguer jusqu'à un dossier prêt à recevoir notre répertoire de travail avec les commandes, suivantes:
 - `dir`: liste le contenu d'un répertoire (répertoire = dossier = folder)
 - `chdir` : navigue dans un sous ou sur répertoire, puis lancer la commande : `git clone https://github.com/svconvert/nuitCreation.git`
