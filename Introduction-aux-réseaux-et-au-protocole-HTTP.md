@@ -23,34 +23,7 @@ Internet désigne le fait que les mach
 
 Chaque ordinateur sur ce vaste réseau est repéré par une adresse IP qui lui est attribuée de facon unique. Il peut exister des sous réseaux privés, dans c'est le nœud d'entrée du réseau qui a cette adresse unique.
 Une adresse IP a cette forme:
-
- `> ipconfig`
-
-`Configuration IP de Windows`
-
-
-`Carte Ethernet Connexion au r▒seau local 2 :`
-
-   `Suffixe DNS propre ▒ la connexion. . . : 0330109p.local`
-   `Adresse IPv6 de liaison locale. . . . .: fe80::689f:91e6:b6d8:e5b8%14`
-   `Adresse IPv4. . . . . . . . . . . . . .: 172.19.48.25`
-   `Masque de sous-r▒seau. . . .▒. . . . . : 255.255.252.0`
-   `Passerelle par d▒faut. . . .▒. . . . . : 172.19.51.245`
-
-`Carte Tunnel Connexion au r▒seau local* 12 :`
-
-   `Statut du m▒dia. . . . . . . . . . . . : M▒dia d▒connect▒`
-   `Suffixe DNS propre ▒ la connexion. . . :`
-
-`Carte Tunnel Connexion au r▒seau local* 9 :`
-
-   `Statut du m▒dia. . . . . . . . . . . . : M▒dia d▒connect▒`
-   `Suffixe DNS propre ▒ la connexion. . . :`
-
-`Carte Tunnel isatap.0330109p.local :`
-
-   `Statut du m▒dia. . . . . . . . . . . . : M▒dia d▒connect▒`
-   `Suffixe DNS propre ▒ la connexion. . . : 0330109p.local`
+![](https://github.com/svconvert/nuitCreation/blob/master/imagesWiki/IP.PNG)
 
 
 # Protocoles et encapsulation (modèle "en couches")
