@@ -76,7 +76,7 @@ Ce sont les balises suivantes:
 * `<section>`
 * `<aside>`
 
-![](https://github.com/svconvert/nuitCreation/blob/master/html5-semantique-finale-kalicube.png)
+![](https://github.com/svconvert/nuitCreation/blob/master/imagesWiki/html5-semantique-finale-kalicube.png)
 
 # Formatter du texte
 
