@@ -7,9 +7,9 @@
 Nous allons tous utiliser gitHub, il faut une branche pour chacun de nos 3 rôles.   
 Fonctionnement des cards et du projet, prise en main par l'équipe chef de projet.
 ### 3- Distribution des rôles   
-- 2 à 4 chefs de projet
-- 6 à 8 reporters
-- 6 à 8 codeurs
+- 2 chefs de projet
+- 2 à 6 reporters
+- 2 à 6 codeurs
 ## II- Brainstorming
 Réfléchir tous ensemble au résultat que l'on veut obtenir, sur le fond (= attention, contenu respectueux) et sur la forme (= présentation du [canevas proposé](https://www.w3schools.com/w3css/tryw3css_templates_architect.htm)).   
 Les équipes Reportage et Chef de projets créent des cards pour le travail de reportage et évaluent la durée de chaque intervention. Pendant ce temps, install gitHub sur un ou 2 postes. L'équipe reporters part en exploration.
