@@ -18,8 +18,9 @@ _Exemple_ : `https://via.placeholder.com/500x333.png/4286f4/3b4149?text=Lycee+Je
 [Iconfinder : créer des icônes (notamment le favicon](https://www.iconfinder.com)   
 [Whimsical : outils pour faire des organigrammes](https://whimsical.co)   
 [Lorem Ipsum](https://fr.lipsum.com/)   
-[W3School : bon outil pour apprendre et tester css](https://www.w3schools.com)   
 
 **Pour aller plus loin**   
+[W3School : bon outil pour apprendre et tester css](https://www.w3schools.com)   
+[OpenClassRooms: plein de cours, sur HTML, CSS et javascript entre autress](https://openclassrooms.com/fr/)   
 [Can I use ? Vérifier la compatibilité du html ou du css](https://caniuse.com)   
 [CodePen : Tester du code HTML - CSS - javascript](https://codepen.io/)   
